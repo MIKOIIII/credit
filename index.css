@@ -1,0 +1,123 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+section.content{
+    font-size: 2rem;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 15%;
+}
+div.top_imag{
+    background-image: url(images/closeup-economist-using-calculator-while-going-through-bills-taxes-office.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100dvh;
+    margin: -10px;
+    position: relative;   
+    background-attachment: fixed; 
+}
+div.per{
+    margin-left: 10%;
+    margin-top: 50px;
+    background-color: rgba(165, 151, 125, 0.671);
+    width: fit-content;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+div.per p{
+    margin: 0px;
+    padding-top: 10px;
+}
+
+.pre1{
+    color: rgb(214, 217, 219);
+    font-size: 80px;
+}
+.pre2{
+    color: rgb(229, 182, 173);
+    font-size: 80px;
+    padding-left: 100px;
+}
+.pre3{
+    color: rgb(214, 217, 219);
+    font-size: 80px;
+}
+.pre4{
+    color: rgb(255, 42, 0);
+    font-size: 80px;
+    padding-left: 100px;
+}
+.dd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+
+
+.sin a {
+    padding: 12px 30px;
+    background-color: #ff2a00;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: 0.3s ease-in-out;
+}
+
+.sin a:hover {
+    background-color: #cc2300;
+}
+
+section.services{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+ section.services h1{
+    margin-top: 30px;
+    width: 100%;
+    text-align: center;
+    color: #008cff;
+    font-size: 35px;
+}
+section.services article{
+    height: fit-content;
+    margin-top: 30px;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    background-color: rgba(233, 215, 182, 0.509);
+    border-radius: 7px;
+    border-radius: 5px;
+    transition: 0.3s;
+    box-shadow: 0px 2px 1px -1px rgba(0, 0, 0, 0.2), 0px 1px 1px 0px rgba(0, 0, 0, 0.14), 0px 1px 3px 0px rgba(0, 0, 0, 0.12);
+}
+section.services article:hover{
+    scale: 1.1;
+}
+section.services article div i , section.contact article i {
+    font-size: 60px;
+    padding: 10px;
+    text-align: center;
+}
+section.services article div h4 , section.contact article h4 {
+    font-size: 30px;
+    color: #00b3ff;
+    padding: 10px;
+    text-align: center;
+}
+section.services article div p , section.contact article p {
+    color: #585959;
+    padding: 10px;
+    text-align: center;
+}
